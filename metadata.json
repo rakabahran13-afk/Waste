@@ -1,0 +1,6 @@
+{
+  "name": "CycleShift",
+  "description": "Interactive Grade 10 sustainability and waste-sorting game exploring material lifecycles, contamination science, and circular economy tradeoffs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
